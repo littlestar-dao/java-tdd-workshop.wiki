@@ -6,5 +6,5 @@ Run command
 java Hello
 ```
 
-* [] assignment
+* [ ] assignment
 # # Clone project from Github
