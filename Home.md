@@ -6,5 +6,5 @@ Run command
 java Hello
 ```
 
-* [] lgkhphpg[
+* [] assignment
 # # Clone project from Github
