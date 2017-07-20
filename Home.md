@@ -35,8 +35,8 @@ javac -d classes1 Hello.java
 java demo.Hello1
 ```
 
-> การรันคำสั่งด้านล่างบน cmd เป็นการตั้งค่าชั่วคราว ถ้าปิด cmd แล้วเปิดเพื่อใช้งานใหม่ก็ต้อง run คำสั่งใหม่ทุกครั้ง
-* assignment
+> การรันคำสั่งข้างต้นบน cmd เป็นการตั้งค่าชั่วคราว ถ้าปิด cmd แล้วเปิดเพื่อใช้งานใหม่ก็ต้อง run คำสั่งใหม่ทุกครั้ง
+
 
 # # Clone project from Github
 * clone project ที่ต้องการ จาก repository บน Github
