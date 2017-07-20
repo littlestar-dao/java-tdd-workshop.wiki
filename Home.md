@@ -1,7 +1,8 @@
 Welcome to the java-tdd-workshop wiki!
 
 ## Run java on cmd
-* ตั้งค่า PATH ที่ติดตั้ง jdk 
+* ตั้งค่า PATH ที่ติดตั้ง JDK
+
 ```
       set JAVA_HOME=<your installation path>
 ```
